@@ -1,5 +1,11 @@
 # FundamentalsOfComputerGraphics-CN
 
+> **归档说明**
+>
+> 《计算机图形学基础》（第五版）已有官方中文版，推荐读者优先阅读官方译本。本仓库的社区翻译工作就此结束，已有译文和讨论保留供查阅。
+>
+> 仓库归档后将只读，不再接受新的 Issue 或 Pull Request。下文的协作和反馈流程仅作历史记录。感谢所有参与翻译、校对和提出建议的朋友！
+
 <div align=center>
 
 <img src="src/img/cover.png" style="zoom:100%;" />
